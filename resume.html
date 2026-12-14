@@ -517,8 +517,8 @@ h1{font:normal clamp(3rem,9vw,6.5rem)/.98 Georgia,serif;letter-spacing:-.06em;ma
 .contacts{justify-content:flex-start;gap:8px 22px;color:var(--muted)}
 a{color:var(--green);text-underline-offset:.2em}
 a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:4px}
-button{background:transparent;border:1px solid var(--green);border-radius:4px;color:var(--green);padding:7px 12px;cursor:pointer;font:inherit;font-size:.85rem}
-button:hover{background:var(--tint)}
+.resume-download{display:inline-block;text-decoration:none;background:transparent;border:1px solid var(--green);border-radius:4px;color:var(--green);padding:7px 12px;cursor:pointer;font:inherit;font-size:.85rem}
+.resume-download:hover{background:var(--tint)}
 .layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);margin-top:32px}
 section+section{margin-top:30px}
 h2{font:normal 1.65rem/1.15 Georgia,serif;margin:0 0 13px;color:var(--green)}
@@ -539,7 +539,7 @@ aside{min-width:0}
 @media print{
   body{background:#fff;font-size:9pt;line-height:1.37}
   .sheet{width:100%;margin:0;padding:0;background:#fff;border:0}
-  button{display:none}
+  .resume-download{display:none}
   header{padding-bottom:12px}
   h1{font-size:39pt;margin:8px 0}
   .subtitle{font-size:10pt;margin-bottom:6px}
@@ -603,7 +603,7 @@ nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text
   <header>
     <div class="topline">
       <p>Résumé</p>
-      <button type="button" id="print">Print / Save PDF</button>
+      <a class="resume-download" href="Devansh-Singh-Resume.pdf" download>Download PDF</a>
     </div>
     <h1>Devansh Singh</h1>
     <p class="subtitle">Computer Science and Engineering student · Freelance Developer</p>
@@ -806,7 +806,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
-document.getElementById("print").addEventListener("click", () => window.print());
 
 </script>
 </body>
